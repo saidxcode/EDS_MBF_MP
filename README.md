@@ -1,6 +1,6 @@
 # Prévoir une alerte vibratoire sur un roulement industriel
 
-**Mini-projet d’EDS · Master 2 MSPRO · Mouvement brownien fractionnaire**
+**Maintenance prédictive · Mouvement brownien fractionnaire**
 
 Lorsque la vibration est sous le seuil, quelle est la probabilité qu’au moins une des six prochaines mesures le dépasse ou l’atteigne ? Chaque mesure est espacée de dix minutes. L’objectif est de savoir si un technicien pourrait anticiper une alerte à l’horizon d’une heure.
 
@@ -16,7 +16,7 @@ Les données proviennent de l’[essai IMS de l’Université de Cincinnati diff
 - Les 687 premières mesures servent à estimer les paramètres. Les 295 suivantes servent au test chronologique. Les paramètres restent fixes pendant le test.
 - On choisit comme seuil expérimental le double de la médiane des 144 premières mesures, soit $A_*=0{,}154853$. Ce choix illustre la méthode et ne constitue pas une norme industrielle.
 
-Avec $A_0=0{,}074179$ et $A_t$ la vibration RMS du roulement 1, on reprend la normalisation du mémoire.
+Avec $A_0=0{,}074179$ et $A_t$ la vibration RMS du roulement 1, on définit l’indice de vibration normalisé suivant.
 
 $$X_t=\\frac{A_t-A_0}{A_*-A_0},\\qquad D=1.$$
 
